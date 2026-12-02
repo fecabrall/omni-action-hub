@@ -5,6 +5,8 @@
 **Menos relato. Mais resolvido.** Uma captura de tela e "Registra esse bug" no
 iMessage viram uma issue no Linear — com evidência anexada e confirmação na conversa.
 
+> **Escopo:** este repositório documenta uma automação multimodal e seu fluxo de desenvolvimento. A criação de uma issue depende de credenciais e serviços configurados; o ACK confirma o recebimento, não a conclusão total do processamento.
+
 <div align="center">
 
 [![🎬 Assista à Demonstração Real (60s)](https://img.shields.io/badge/🎬_Demo_Real-Assistir_no_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/HQ94KQGZa-c)
